@@ -1,0 +1,225 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Protest+Guerrilla&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    font-family: "Poppins", sans-serif;
+
+}
+
+body {
+    background-color: black;
+}
+
+.back {
+    display: flex;
+    justify-content: center;
+    /* align-items: center; */
+    width: 100vw;
+    height: 100vh;
+
+}
+
+.card {
+    width: 350px;
+    height: 70px;
+    border-radius: 20px;
+    background-color: rgba(255, 255, 255, 0.364);
+    margin-top: 30px;
+    backdrop-filter: blur(6px);
+    color: rgb(18, 17, 17);
+    box-shadow: 2px 2px 20px black;
+}
+
+.search input {
+    padding: 4px 14px;
+    border-radius: 10px;
+    margin: 10px;
+    border: none;
+    background-color: rgba(255, 255, 255, 0.364);
+    
+}
+
+input::placeholder {
+    color: rgba(0, 0, 0, 0.850);
+    opacity: 50;
+}
+
+#Invalid {
+    font-size: 19px;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 7px;
+    color: rgb(0, 0, 0);
+    display: none;
+}
+
+#btn {
+    display: flex;
+    padding-top: 10px;
+    padding: 4px;
+    width: 30px;
+    border: none;
+    background-color: rgba(255, 255, 255, 0.364);
+    border-radius: 100px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+
+}
+
+#btn:hover {
+    background-color: #e4dcdccb;
+
+}
+
+.search {
+    padding-top: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-bottom: 50px;
+}
+
+.search input {
+    border: none;
+    transition: background-color 0.5s ease;
+
+}
+
+.search input:hover {
+    background-color: #e4dcdccb;
+
+}
+
+
+
+.w1 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+
+}
+
+.w1 img {
+    width: 100px;
+    margin-top: -30px;
+}
+
+#temp {
+    font-size: 42px;
+    margin-top: -20px;
+}
+
+#city {
+    font-size: 25px;
+    margin-top: -12px;
+    padding-bottom: 40px;
+}
+
+.w2 {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-top: 40px;
+    padding-bottom: 80px;
+}
+
+.humidity {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    margin-left: 20px;
+}
+
+.wind {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    margin-right: 20px;
+}
+
+.humidity img {
+    width: 70px;
+}
+
+.wind img {
+    width: 70px;
+}
+
+#th {
+    font-size: 20px;
+}
+
+#tw {
+    font-size: 20px;
+}
+
+.shape {
+    width: 200px;
+    height: 200px;
+    background-color: red;
+    position: absolute;
+
+}
+
+.shape:hover {
+    transform: translate(10px);
+    transition: 1s;
+}
+
+.shape1 {
+    left: 730px;
+    top: 95px;
+    border-top-left-radius: 50%;
+    border-top-right-radius: 30%;
+    border-bottom-left-radius: 30%;
+    border-bottom-right-radius: 30%;
+
+}
+
+.shape2 {
+    width: 100px;
+    height: 100px;
+    left: 780px;
+    top: 415px;
+
+    border-top-left-radius: 50%;
+    border-top-right-radius: 30%;
+    border-bottom-left-radius: 30%;
+    border-bottom-right-radius: 30%;
+
+}
+
+.shape3 {
+    width: 100px;
+    height: 100px;
+    left: 400px;
+    top: 185px;
+    border-top-left-radius: 50%;
+    border-top-right-radius: 30%;
+    border-bottom-left-radius: 30%;
+    border-bottom-right-radius: 30%;
+
+}
+
+.shape4 {
+
+    left: 340px;
+    top: 380px;
+
+    border-top-left-radius: 50%;
+    border-top-right-radius: 30%;
+    border-bottom-left-radius: 30%;
+    border-bottom-right-radius: 30%;
+
+}
+
+.weatherStatus {
+    display: none;
+}
